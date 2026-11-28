@@ -43,4 +43,4 @@ I build web and mobile products end to end: database design, REST APIs, admin pa
 Open to freelance projects, agency partnerships and remote roles.
 
 - Email: [gurindersarai1992@gmail.com](mailto:gurindersarai1992@gmail.com)
-- LinkedIn: [linkedin.com/in/gurinder-singh-4b4520110](https://www.linkedin.com/in/gurinder-singh-4b4520110/)
+- LinkedIn: [linkedin.com/in/gurindersarai](https://www.linkedin.com/in/gurindersarai/)
